@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    /* Set to the new slate 50 / dark slate base */
+    @apply text-brand-charcoal font-sans bg-brand-light antialiased;
+  }
+}
+
+@layer utilities {
+  .industrial-card {
+    @apply bg-white border border-brand-steel/20 relative overflow-hidden transition-colors hover:border-brand-steel/50;
+  }
+
+  .industrial-button {
+    @apply px-8 py-4 bg-brand-red text-white font-bold tracking-wide transition-colors text-sm hover:bg-brand-darkRed;
+  }
+}
