@@ -11,7 +11,7 @@ const Products = () => {
             category: 'Dye Synthesis',
             shortDesc: 'Colouration solution for all types of fabrics.',
             applications: ['Disperse Dyes for Polyester', 'Reactive Dyes for Cellulosics', 'Acid / Metal Complex Dyes', 'Basic / Acrylic Dyes'],
-            swatchImage: '/images/About-Us-Quality.jpg'
+            swatchImage: '/images/products/textiledye.jpg'
         },
         {
             id: "PR-PIG",
@@ -20,7 +20,7 @@ const Products = () => {
             category: 'Emulsions',
             shortDesc: 'Eco-friendly Pigment Emulsion for textile application.',
             applications: ['Textile Print Systems', 'Eco-Friendly Print Formulations'],
-            swatchImage: '/images/Sustainability-Environment.jpg'
+            swatchImage: '/images/products/pigment-emulsion-1484028133-2679144.jpeg'
         },
         {
             id: "PR-SPC",
@@ -29,7 +29,7 @@ const Products = () => {
             category: 'Chemicals',
             shortDesc: 'Wide range of Eco-friendly chemicals for Textile application.',
             applications: ['Pretreatment', 'After Treatment', 'Dyeing & Printing', 'Finishing'],
-            swatchImage: '/images/Sustainability-Product-Safety.jpg'
+            swatchImage: '/images/products/speciality.webp'
         },
         {
             id: "PR-LTH-D",
@@ -38,7 +38,7 @@ const Products = () => {
             category: 'Dye Synthesis',
             shortDesc: 'Exclusive range of performance dyes for Leather application.',
             applications: ['Performance Leather', 'Apparel Leather', 'Automotive Leather'],
-            swatchImage: '/images/About-Us-Overview.jpg'
+            swatchImage: '/images/products/leather.jfif'
         },
         {
             id: "PR-LTH-C",
@@ -47,7 +47,7 @@ const Products = () => {
             category: 'Chemicals',
             shortDesc: 'Dyeing auxiliaries and performance chemicals for Leather application.',
             applications: ['Dyeing Auxiliaries', 'Performance Finishes', 'Tanning Agents'],
-            swatchImage: '/images/Sustainability-OHS.jpg'
+            swatchImage: '/images/products/leather-chemicals.jpg'
         },
         {
             id: "PR-NON",
@@ -56,7 +56,7 @@ const Products = () => {
             category: 'Dye Synthesis',
             shortDesc: 'Exclusive Range of dyes for Engineering Plastics, Inks, and Coatings.',
             applications: ['Engineering Plastics', 'Brilliant Dyes for Inks & Coating', 'Dyes for Coloured Smokes'],
-            swatchImage: '/images/chariman-colourtex.jpeg'
+            swatchImage: '/images/products/nontextile.jfif'
         },
         {
             id: "PR-DIG",
@@ -65,7 +65,7 @@ const Products = () => {
             category: 'Inks',
             shortDesc: 'Digital Printing Inks for Textile transfer and direct printing.',
             applications: ['Polyester Digital Print', 'Cellulosics', 'Nylon', 'Silk & Transfer Printing'],
-            swatchImage: '/images/Hero-Factory.jpg'
+            swatchImage: '/images/products/ink.jfif'
         },
         {
             id: "PR-THK",
@@ -74,7 +74,7 @@ const Products = () => {
             category: 'Auxiliaries',
             shortDesc: 'Textile printing thickeners for polyester and cellulosics.',
             applications: ['Printex', 'Polyester Thickeners', 'Cellulosics Thickeners'],
-            swatchImage: '/images/Hero-Factory.jpg'
+            swatchImage: '/images/products/thickner.jfif'
         }
     ];
 
@@ -144,13 +144,13 @@ const Products = () => {
                                     <li>
                                         <label className="flex items-start gap-3 cursor-pointer">
                                             <input type="checkbox" defaultChecked className="mt-0.5 w-4 h-4 text-brand-charcoal rounded-sm focus:ring-brand-charcoal border-slate-400" />
-                                            <span className="text-brand-charcoal font-bold">ZDHC MRSL V3.1 Level 3</span>
+                                            <span className="text-brand-charcoal font-bold">Level 3 Conformance</span>
                                         </label>
                                     </li>
                                     <li>
                                         <label className="flex items-start gap-3 cursor-pointer">
                                             <input type="checkbox" className="mt-0.5 w-4 h-4 text-brand-charcoal rounded-sm focus:ring-brand-charcoal border-slate-400" />
-                                            <span className="text-brand-charcoal font-bold">bluesign® System Partner</span>
+                                            <span className="text-brand-charcoal font-bold">Global Sustainability Standard</span>
                                         </label>
                                     </li>
                                 </ul>

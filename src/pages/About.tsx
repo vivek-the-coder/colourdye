@@ -16,7 +16,7 @@ const About = () => {
                         Built for Global Scale.
                     </h1>
                     <p className="text-lg sm:text-xl text-slate-400 max-w-2xl leading-relaxed font-medium">
-                        Colourtex is the largest dyestuff manufacturer in the Indian subcontinent. Backed by 50+ years of relentless scaling, our production infrastructure serves the global textile and leather chemistry sectors with unquestioned compliance.
+                        Colourdye operates one of the most advanced dyestuff manufacturing infrastructures globally. Backed by decades of relentless scaling, our production facilities serve the textile and leather chemistry sectors with unquestioned compliance.
                     </p>
                 </div>
             </div>
@@ -30,15 +30,15 @@ const About = () => {
                             Chairman's Message
                         </h2>
                         <h3 className="text-xl font-bold text-brand-charcoal mb-4">
-                            Jayantibhai Jariwala <br />
-                            <span className="text-sm text-brand-steel uppercase tracking-widest">Founder, Chairman & Managing Director</span>
+                            Executive Leadership <br />
+                            <span className="text-sm text-brand-steel uppercase tracking-widest">Board of Directors</span>
                         </h3>
 
                         <div className="space-y-6">
                             <div>
                                 <h4 className="font-bold text-brand-charcoal uppercase tracking-widest text-xs mb-2 text-brand-red">Legacy</h4>
                                 <p className="text-slate-600 leading-relaxed text-[15px] font-medium">
-                                    I derive great satisfaction having steered this organization to its apex leadership in the domestic dyestuff industry since our establishment in 1967. Today, our products serve as the definitive benchmark for industrial quality and performance.
+                                    We derive great satisfaction having steered this organization to its apex leadership in the industrial dyestuff sector. Today, our products serve as the definitive benchmark for industrial quality, consistency, and performance in global supply chains.
                                 </p>
                             </div>
 
@@ -52,7 +52,7 @@ const About = () => {
                             <div>
                                 <h4 className="font-bold text-brand-charcoal uppercase tracking-widest text-xs mb-2 text-brand-red">Vision</h4>
                                 <p className="text-slate-600 leading-relaxed text-[15px] font-medium">
-                                    Ecological commitments in dyestuff manufacture are paramount. We shall ensure strict compliance at every step, driven by my ultimate vision: to transform Colourtex into the undisputed global market leader in textile and leather chemistry.
+                                    Ecological commitments in dyestuff manufacture are paramount. We shall ensure strict compliance at every step, driven by our ultimate vision: to maintain Colourdye as an undisputed global market leader in textile and leather chemistry.
                                 </p>
                             </div>
                         </div>
@@ -60,12 +60,12 @@ const About = () => {
                         <div className="grid grid-cols-2 gap-6 mt-8">
                             <div className="bg-slate-50 p-4 sm:p-6 border border-slate-200">
                                 <Factory className="text-brand-red mb-3 sm:mb-4" size={32} />
-                                <div className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-1">6</div>
+                                <div className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-1">Scale</div>
                                 <div className="text-[10px] sm:text-xs font-bold text-brand-steel uppercase tracking-widest">Mega-Facilities</div>
                             </div>
                             <div className="bg-slate-50 p-4 sm:p-6 border border-slate-200">
                                 <Users className="text-brand-red mb-3 sm:mb-4" size={32} />
-                                <div className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-1">4,000+</div>
+                                <div className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-1">Global</div>
                                 <div className="text-[10px] sm:text-xs font-bold text-brand-steel uppercase tracking-widest">Technical Workforce</div>
                             </div>
                         </div>
@@ -73,7 +73,7 @@ const About = () => {
                     <div className="flex flex-col h-full justify-center">
                         {/* Real industrial plant image from Colourtex */}
                         <div className="relative border-4 border-slate-200 shadow-sm bg-slate-50 overflow-hidden w-full aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:flex-1">
-                            <img src="/images/chariman-colourtex.jpeg" alt="Jayantibhai Jariwala" className="absolute inset-0 w-full h-full object-contain grayscale contrast-125 bg-slate-100 p-4" />
+                            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?q=80&w=2069&auto=format&fit=crop" alt="Executive Leadership" className="absolute inset-0 w-full h-full object-cover grayscale contrast-125 bg-slate-100 p-4" />
                         </div>
                     </div>
                 </div>
@@ -84,7 +84,7 @@ const About = () => {
                     {/* Integration of True Corporate Overview and Vision/Mission (LIGHT GREY CONTEXT) */}
                     <div className="grid lg:grid-cols-2 gap-16">
                         <div className="order-2 lg:order-1 relative">
-                            <div className="w-full h-[300px] sm:h-[500px] bg-[url('/images/About-Us-Overview.jpg')] bg-cover bg-center grayscale contrast-125 border-4 border-slate-100 shadow-sm"></div>
+                            <div className="w-full h-[300px] sm:h-[500px] bg-[url('https://images.unsplash.com/photo-1613665813446-82a78c468a1d?q=80&w=2058&auto=format&fit=crop')] bg-cover bg-center grayscale contrast-125 border-4 border-slate-100 shadow-sm"></div>
                         </div>
                         <div className="order-1 lg:order-2">
                             <h2 className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-4 sm:mb-6 uppercase tracking-tight flex items-center gap-3 sm:gap-4">
@@ -92,10 +92,10 @@ const About = () => {
                                 Company Overview
                             </h2>
                             <p className="text-slate-600 leading-relaxed text-[15px] mb-4 sm:mb-6 font-medium">
-                                Founded in 1967 by the present Chairman and Managing Director Mr. Jayantibhai Jariwala, Colourtex commenced dyestuff manufacturing in 1976 at Pandesara, an industrial suburb of Surat, Gujarat. Today, our manufacturing capabilities are unmatched in the Indian subcontinent.
+                                Founded on principles of chemical precision and export scale, Colourdye commenced dyestuff manufacturing by prioritizing backward integration. Today, our manufacturing capabilities represent the apex of industrial chemistry processing.
                             </p>
                             <p className="text-slate-600 leading-relaxed text-[15px] mb-6 font-medium">
-                                Colourtex owes its immense strength to its foundational infrastructure, featuring a captive surface water reservoir, co-generation coal-based turbines, dedicated landfill sites, and formidable backward integration established over four decades of chemical excellence.
+                                Colourdye owes its immense strength to its foundational infrastructure, featuring captive surface water reservoirs, co-generation turbines, dedicated landfill sites, and formidable supply chain independence established over decades of excellence.
                             </p>
 
                             <div className="grid sm:grid-cols-2 gap-4 sm:gap-6 mt-8 sm:mt-12">
@@ -123,14 +123,14 @@ const About = () => {
                         </div>
                         <h2 className="text-2xl sm:text-4xl font-black mb-4 sm:mb-6 uppercase tracking-tight">Zero Liquid Discharge (ZLD)</h2>
                         <p className="text-slate-300 leading-relaxed mb-8 text-base sm:text-lg">
-                            Scale requires responsibility. Colourtex has invested heavily in state-of-the-art effluent treatment methodologies. Our primary facilities operate on a strict Zero Liquid Discharge mandate, recovering and reusing over 95% of process water.
+                            Scale requires responsibility. Colourdye has invested heavily in state-of-the-art effluent treatment methodologies. Our primary facilities operate on a strict Zero Liquid Discharge mandate, recovering and reusing the vast majority of process water.
                         </p>
                         <ul className="space-y-4">
                             {[
-                                'Co-generation power plants with 40MW capacity',
+                                'Co-generation power infrastructure',
                                 'Advanced reverse osmosis and multiple effect evaporators',
                                 'Dedicated landfill facilities engineered to international environmental standards',
-                                'Bluesign® approved and ZDHC MRSL V3.1 compliant formulations'
+                                'Global sustainability standard compliant formulations'
                             ].map((item, i) => (
                                 <li key={i} className="flex items-start gap-3">
                                     <ShieldCheck className="text-brand-red shrink-0 mt-1" size={20} />
@@ -146,7 +146,7 @@ const About = () => {
                 {/* Global Reach Map Concept (WHITE) */}
                 <div className="text-center mb-12 sm:mb-16">
                     <h2 className="text-2xl sm:text-3xl font-black text-brand-charcoal mb-4 uppercase tracking-tight">Global Export Network</h2>
-                    <p className="text-slate-600 max-w-2xl mx-auto font-medium px-4 sm:px-0 text-[15px]">Exporting premium industrial technology to formulation hubs across the Americas, Europe, and Asia since 1968.</p>
+                    <p className="text-slate-600 max-w-2xl mx-auto font-medium px-4 sm:px-0 text-[15px]">Exporting premium industrial technology to formulation hubs across the Americas, Europe, and Asia.</p>
                 </div>
 
                 <div className="bg-slate-50 border border-slate-200 p-4 sm:p-8 shadow-inner mb-16 sm:mb-20 relative overflow-hidden min-h-[300px] sm:min-h-[400px] flex items-center justify-center">

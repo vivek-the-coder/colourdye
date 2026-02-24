@@ -70,7 +70,7 @@ const Navigation = () => {
                         </div>
                         <div className="flex flex-col">
                             <span className={`font-black text-3xl tracking-tighter uppercase transition-colors ${isScrolled ? 'text-brand-charcoal' : 'text-white'}`}>
-                                COLOURTEX
+                                COLOURDYE
                             </span>
                         </div>
                     </Link>

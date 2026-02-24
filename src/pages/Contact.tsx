@@ -170,9 +170,9 @@ const Contact = () => {
                                     <div>
                                         <h4 className="font-bold text-slate-400 mb-1 text-xs uppercase tracking-widest">Head Office</h4>
                                         <p className="text-white text-sm leading-loose font-medium">
-                                            91, Bhestan<br />
-                                            Surat – 395 023<br />
-                                            Gujarat, India
+                                            100 Industrial Parkway<br />
+                                            Metropolis – 10001<br />
+                                            Manufacturing District, Global
                                         </p>
                                     </div>
                                 </div>
@@ -182,9 +182,9 @@ const Contact = () => {
                                     <div>
                                         <h4 className="font-bold text-slate-400 mb-1 text-xs uppercase tracking-widest">Registered Office</h4>
                                         <p className="text-white text-sm leading-loose font-medium">
-                                            Survey No.80 Bhestan, GIDC, Pandesara<br />
-                                            Surat – 394 221<br />
-                                            Gujarat, India
+                                            Technology Park, Zone 4<br />
+                                            Innovation Hub – 20002<br />
+                                            Production District, Global
                                         </p>
                                     </div>
                                 </div>
@@ -194,8 +194,8 @@ const Contact = () => {
                                     <div>
                                         <h4 className="font-bold text-slate-400 mb-1 text-xs uppercase tracking-widest">Sales & Corporate Desk</h4>
                                         <p className="text-white text-sm leading-loose font-medium">
-                                            +91 261 2897800 / 01<br />
-                                            +91 261 2890122 / 775
+                                            +1 800 555-0199<br />
+                                            +1 800 555-0200
                                         </p>
                                     </div>
                                 </div>
@@ -205,9 +205,9 @@ const Contact = () => {
                                     <div>
                                         <h4 className="font-bold text-slate-400 mb-1 text-xs uppercase tracking-widest">Email Directory</h4>
                                         <p className="text-white text-sm leading-loose font-medium flex flex-col gap-1">
-                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">General:</span> info@colourtex.co.in</span>
-                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">Export:</span> sales.surat@colourtex.co.in</span>
-                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">Domestic:</span> sales.domestic@colourtex.co.in</span>
+                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">General:</span> info@colourdye.demo</span>
+                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">Export:</span> export@colourdye.demo</span>
+                                            <span><span className="text-slate-500 w-20 inline-block text-xs uppercase">Tech:</span> support@colourdye.demo</span>
                                         </p>
                                     </div>
                                 </div>

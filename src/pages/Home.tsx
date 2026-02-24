@@ -9,7 +9,7 @@ const Home = () => {
                 {/* Left: Copy & Metrics */}
                 <div className="flex flex-col justify-center px-6 sm:px-12 lg:px-24 py-8 lg:py-0 order-last lg:order-first">
                     <div className="mb-6 lg:mb-12 mt-4 lg:mt-0">
-                        <span className="text-[10px] sm:text-xs font-bold tracking-widest text-brand-steel uppercase bg-slate-100 px-3 py-1 border-l-2 border-brand-red">Est. 1967 — Export-Grade Dye Systems</span>
+                        <span className="text-[10px] sm:text-xs font-bold tracking-widest text-brand-steel uppercase bg-slate-100 px-3 py-1 border-l-2 border-brand-red">High-Capacity Export-Grade Systems</span>
                     </div>
 
                     <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black text-brand-charcoal mb-4 lg:mb-8 leading-[1.1] tracking-tight">
@@ -17,7 +17,7 @@ const Home = () => {
                     </h1>
 
                     <p className="text-[15px] sm:text-[17px] font-medium text-brand-steel mb-8 lg:mb-12 max-w-xl leading-relaxed">
-                        Serving Global Textile Industries since last five decades. With state-of-art manufacturing infrastructure, Colourtex is the largest dyestuff company in the Indian subcontinent.
+                        Serving global textile and industrial markets for decades. With state-of-the-art manufacturing infrastructure, Colourdye operates as the premier export-focused synthesis partner.
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-4 mb-8 lg:mb-16 animate-fade-in">
@@ -32,9 +32,9 @@ const Home = () => {
                     {/* Proper Metrics Flex Container */}
                     <div className="grid grid-cols-2 lg:flex lg:flex-nowrap gap-4 lg:gap-12 pt-6 lg:pt-8 border-t border-brand-border">
                         {[
-                            { val: '50+', label: 'Years Legacy' },
-                            { val: '50,000+', label: 'MT Capacity' },
-                            { val: '80+', label: 'Export Countries' },
+                            { val: 'Decades', label: 'Manufacturing Legacy' },
+                            { val: 'High-Vol', label: 'Metric Ton Capacity' },
+                            { val: 'Global', label: 'Export Presence' },
                             { val: '100%', label: 'Forward Integrated' }
                         ].map(m => (
                             <div key={m.label} className="group flex-shrink-0 bg-slate-50 lg:bg-transparent p-4 lg:p-0 border border-slate-200 lg:border-none">
@@ -67,12 +67,12 @@ const Home = () => {
                             <span className="text-brand-steel font-bold uppercase tracking-widest text-xs mb-4 block border-l-2 border-brand-red pl-3">Quality Validation</span>
                             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-brand-charcoal mb-4 lg:mb-6 tracking-tight">Technical Authority at Scale.</h2>
                             <p className="text-[15px] sm:text-[17px] font-medium text-brand-steel mb-10 lg:mb-12 leading-relaxed">
-                                Colourtex R&D is constantly engaged in product and process development and optimization to achieve international legal compliance as well as stringent ecological specifications of brands and retailers.
+                                Colourdye R&D is constantly engaged in product and process development and optimization to achieve international legal compliance as well as stringent ecological specifications of brands and retailers.
                             </p>
 
                             <div className="space-y-6 lg:space-y-8">
                                 {[
-                                    { title: 'Chairman\'s Vision', desc: 'My people are my real assets; they are the future of Colourtex. Learn more about our capabilities.' },
+                                    { title: 'Leadership Vision', desc: 'Our people are our real assets; they are the future of Colourdye. Learn more about our capabilities.' },
                                     { title: 'Sustainability Commitment', desc: 'Together, we are making the world a better place to live. Learn more about our environmental initiatives.' },
                                     { title: 'Global Capability', desc: 'Read more about the company, management and its core values.' }
                                 ].map((pillar, i) => (
@@ -104,8 +104,8 @@ const Home = () => {
 
                     <div className="grid md:grid-cols-2 gap-4 lg:gap-6">
                         {[
-                            { title: 'Coracron Pigments', sub: 'Aqueous Emulsion', img: '/images/About-Us-CSR.jpg', tech: 'High-Fastness Pigment Systems' },
-                            { title: 'Artistri® Partnership', sub: 'DuPont™ Alliance', img: '/images/Sustainability-Certification.jpg', tech: 'Digital Textile Print Formulations' },
+                            { title: 'Aqueous Pigments', sub: 'Emulsion Systems', img: '/images/About-Us-CSR.jpg', tech: 'High-Fastness Pigment Systems' },
+                            { title: 'Digital Architectures', sub: 'Strategic Alliance', img: '/images/Sustainability-Certification.jpg', tech: 'Digital Textile Print Formulations' },
                             { title: 'Reactive Systems', sub: 'Cellulosic Fibers', img: '/images/About-Us-Quality.jpg', tech: 'Deep Shade Reactive Dyeing' },
                             { title: 'Specialty Auxiliaries', sub: 'Textile Processing', img: '/images/Sustainability-OHS.jpg', tech: 'Precision Dyeing Chemistry' }
                         ].map(app => (
@@ -136,13 +136,13 @@ const Home = () => {
                         Backward-Integrated Supply Security.
                     </h2>
                     <p className="text-[17px] text-brand-steel mb-16 max-w-3xl mx-auto leading-relaxed">
-                        We don't rely on third-party supply chains. Colourtex commands the exact synthesis from essential intermediates to finished dyes, neutralizing global market volatilities for our partners.
+                        We don't rely on third-party supply chains. Colourdye commands the exact synthesis from essential intermediates to finished dyes, neutralizing global market volatilities for our partners.
                     </p>
 
                     <div className="grid md:grid-cols-3 gap-8 text-left">
                         {[
-                            { val: '50,000+', unit: 'Metric Tons', label: 'Annual Production Capacity' },
-                            { val: '6', unit: 'Dedicated Facilities', label: 'Manufacturing Infrastructure' },
+                            { val: 'Mass Scale', unit: 'Metric Tons', label: 'Annual Production Capacity' },
+                            { val: 'Multiple', unit: 'Dedicated Facilities', label: 'Manufacturing Infrastructure' },
                             { val: '100%', unit: 'Process Control', label: 'Backward Integration' }
                         ].map(stat => (
                             <div key={stat.label} className="pt-8 border-t-2 border-slate-200">
@@ -166,16 +166,16 @@ const Home = () => {
                         <span className="text-brand-red font-bold uppercase tracking-widest text-xs mb-4 block border-l-2 border-brand-red pl-3">Global Standards</span>
                         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-4 lg:mb-6 tracking-tight">Regulatory Compliance.</h2>
                         <p className="text-[15px] sm:text-[17px] font-medium text-slate-600 lg:text-slate-400 max-w-3xl leading-relaxed">
-                            Management at Colourtex is fully committed to sustaining Environment and Nature. A dedicated environmental professional team at Colourtex has developed and implemented an active environmental management program.
+                            Management at Colourdye is fully committed to sustaining Environment and Nature. A dedicated environmental professional team at Colourdye has developed and implemented an active environmental management program.
                         </p>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
                         {[
-                            { title: 'ZDHC MRSL V3.1', desc: 'Level 3 Conformance', img: '/images/ZDHC-oog5an97ewhompi9xv50h3t56mkcpkrcrtg9b0vg8w.png' },
-                            { title: 'ECO PASSPORT', desc: 'OEKO-TEX®', img: '/images/ECO-PASSPORT-LOGO-r68m0yq0u37oactna8j8htnjv8oh00ey6jg6w02zgg.png' },
-                            { title: 'bluesign® Partner', desc: 'Traceable Config', img: '/images/BLUESIGN-oog5flujhfa5wmauz0c4muqq1u43c2gcsdeihlineo.png' },
-                            { title: 'GOTS', desc: 'Global Organic Standard', img: '/images/gots-logo_web_2018-r4j1w5mztjauz4wc61kxhqdl3k4klr4z07cchxvr40.png' }
+                            { title: 'Chemical Traceability', desc: 'Level 3 Conformance', img: '/images/ZDHC-oog5an97ewhompi9xv50h3t56mkcpkrcrtg9b0vg8w.png' },
+                            { title: 'Eco Certification', desc: 'Global Standard', img: '/images/ECO-PASSPORT-LOGO-r68m0yq0u37oactna8j8htnjv8oh00ey6jg6w02zgg.png' },
+                            { title: 'Sustainability Partner', desc: 'Traceable Config', img: '/images/BLUESIGN-oog5flujhfa5wmauz0c4muqq1u43c2gcsdeihlineo.png' },
+                            { title: 'Organic Processing', desc: 'Global Organic Standard', img: '/images/gots-logo_web_2018-r4j1w5mztjauz4wc61kxhqdl3k4klr4z07cchxvr40.png' }
                         ].map(comp => (
                             <div key={comp.title} className="p-6 lg:p-8 bg-slate-50 lg:bg-slate-900 border border-slate-200 lg:border-slate-800 hover:border-brand-red transition-colors flex flex-row lg:flex-col items-center lg:items-start text-left gap-4 lg:gap-0 mt-2 lg:mt-0">
                                 <div className="lg:mb-6 bg-white p-2 border border-slate-200 lg:border-none rounded shrink-0">

@@ -15,19 +15,19 @@ const Footer = () => {
                                 C
                             </div>
                             <span className="font-black text-2xl text-white tracking-tighter uppercase whitespace-nowrap">
-                                Colourtex
+                                Colourdye
                             </span>
                         </div>
                         <p className="text-sm leading-relaxed mb-8 max-w-sm">
-                            India's leading export-driven dye technology manufacturer since 1967. Engineering precise color chemistries for the global textile industry.
+                            Export-focused color chemistry manufacturer. Engineering precise formulations for global industrial systems.
                         </p>
 
                         <div className="flex flex-col gap-4 text-sm font-bold">
-                            <a href="tel:+912612890122" className="flex items-center gap-3 hover:text-white transition-colors">
-                                <Phone size={16} className="text-brand-red" /> +91 261 2890122
+                            <a href="tel:+18005550199" className="flex items-center gap-3 hover:text-white transition-colors">
+                                <Phone size={16} className="text-brand-red" /> +1 800 555-0199
                             </a>
-                            <a href="mailto:info@colourtex.co.in" className="flex items-center gap-3 hover:text-white transition-colors">
-                                <Mail size={16} className="text-brand-red" /> info@colourtex.co.in
+                            <a href="mailto:industrial@colourdye.demo" className="flex items-center gap-3 hover:text-white transition-colors">
+                                <Mail size={16} className="text-brand-red" /> industrial@colourdye.demo
                             </a>
                         </div>
                     </div>
@@ -72,7 +72,7 @@ const Footer = () => {
 
                 {/* Bottom Bar */}
                 <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-bold uppercase tracking-widest">
-                    <p className="text-slate-500">&copy; {new Date().getFullYear()} COLOURTEX INDUSTRIES PVT. LTD.</p>
+                    <p className="text-slate-500">&copy; {new Date().getFullYear()} COLOURDYE INDUSTRIAL DEMO</p>
                     <div className="flex gap-6 text-slate-600">
                         <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="hover:text-white transition-colors flex items-center gap-1">
                             <Linkedin size={16} /> LinkedIn
